@@ -1,4 +1,5 @@
 from fastapi import FastAPI, status
+from fastapi.middleware.cors import CORSMiddleware
 
 from app.models import OrderRequest, OrderResponse
 from app.repository import OrderRepository
@@ -8,6 +9,14 @@ repository = OrderRepository()
 service = OrderService(repository)
 
 app = FastAPI(title="CommerceHub Order API")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 
 @app.get("/health")

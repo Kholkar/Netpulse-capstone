@@ -1,0 +1,28 @@
+:root {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #20231f;
+  background: #dfe5dc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+input {
+  letter-spacing: 0;
+}

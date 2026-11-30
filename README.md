@@ -5,14 +5,26 @@ storage. Orders are cleared when the server restarts.
 
 ## Run
 
+Start the FastAPI backend:
+
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
 Open http://127.0.0.1:8000/docs for Swagger UI.
+
+In a second terminal, start the React frontend:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:5173. The frontend reads `VITE_API_BASE_URL` from `frontend/.env` (see `frontend/.env.example`).
 
 ## Endpoints
 
